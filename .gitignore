@@ -1,0 +1,6 @@
+# Cartella di output della build
+/build
+
+# Cartella di cache e artefatti di Gradle
+/.gradle
+
